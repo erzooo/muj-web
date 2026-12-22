@@ -1,11 +1,43 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="cs">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Svět lyžování - Úvod</title>
 </head>
 <body>
-    
+    <!-- Sémantické elementy pomáhají vyhledávačům, čtečkám obrazovky a dalším vývojářům pochopit strukturu stránky a význam jednotlivých částí. -->
+    <header>
+        <h1>Svět lyžování</h1>
+        <nav>
+            <a href="index.html">Úvod</a> |
+            <a href="strediska.html">Lyžařská střediska</a> |
+            <a href="kontakt.html">Kontakt</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Vítejte na horách</h2>
+        <p>Tento web je věnovaný lyžování, zimním sportům a výběru dobrých sjezdovek v Česku i v Alpách.</p>
+        <p>Lyžování je skvělý způsob, jak strávit zimu aktivně na čerstvém vzduchu a užít si rychlou jízdu po upraveném sněhu.</p>
+
+        <h2>Základní výbava na svah</h2>
+        <ul>
+            <li>Lyže a lyžařské boty</li>
+            <li>Hůlky</li>
+            <li>Helma a lyžařské brýle</li>
+            <li>Nepromokavá bunda, kalhoty a rukavice</li>
+        </ul>
+
+        <img src="img/Lyze1.jpg" alt="Zasněžený lyžařský svah za slunečného dne" width="400">
+
+        <h2>Ukázka ze sjezdovky</h2>
+        <!-- Atribut controls zobrazí ovládací prvky přehrávače (play, pauza, hlasitost), bez něj by video nešlo spustit ani ovládat. -->
+        <video src="media/lyzovani.mp4" controls width="400"></video>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Vilém Slepička</p>
+    </footer>
 </body>
 </html>
